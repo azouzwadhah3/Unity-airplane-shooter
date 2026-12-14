@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b6e6b63150f94fdabfe6f9f3bcdfae41
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - fighterSprite: {fileID: 21300000, guid: 394b5b0edcab9644e883ef25893924dd, type: 3}
+  - engineFlamePrefab: {fileID: 100100000, guid: 7baa347ea8e001e48bb257a28057c6e8, type: 3}
+  - fireballPrefab: {fileID: 100100000, guid: d17799e01588538449a360ded5bd038c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
